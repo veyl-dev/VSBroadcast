@@ -1,0 +1,17 @@
+name: VSBroadcast
+version: 1.0.0
+main: studio.veyl.vsbroadcast.VSBroadcast
+api-version: '1.21'
+description: Configurable cross-platform server announcements.
+author: Veyl Studio
+folia-supported: true
+commands:
+  broadcast:
+    description: Send a server-wide announcement.
+    usage: /broadcast <Actionbar|Broadcast|Chat|Title|Custom|Help>
+    aliases: [nsbc, bc]
+    permission: vsbroadcast.admin
+permissions:
+  vsbroadcast.admin:
+    description: Allows sending announcements and reloading VSBroadcast.
+    default: op
