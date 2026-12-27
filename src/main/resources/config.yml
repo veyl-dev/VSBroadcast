@@ -1,0 +1,39 @@
+settings:
+  permission: "vsbroadcast.admin"
+  prefix: "&lVSBROADCAST &8|"
+  default-title: "&#71F5FF&lANNOUNCEMENT"
+  sound:
+    enabled: true
+    name: "block.note_block.pling"
+    volume: 1.0
+    pitch: 1.0
+  title:
+    fade-in-ticks: 6
+    stay-ticks: 60
+    fade-out-ticks: 6
+  chat:
+    blank-lines-around: true
+messages:
+  no-permission: "&cYou do not have permission to use this command."
+  reload: "&aConfiguration reloaded successfully."
+  usage-actionbar: "&cUsage: /bc Actionbar <message>"
+  usage-broadcast: "&cUsage: /bc Broadcast <message>"
+  usage-chat: "&cUsage: /bc Chat <message>"
+  usage-title: "&cUsage: /bc Title <message>"
+  usage-custom: "&cUsage: /bc Custom <title> <subtitle>"
+  sent-actionbar: "&aActionbar announcement sent successfully!"
+  sent-broadcast: "&aBroadcast announcement sent successfully!"
+  sent-chat: "&aChat announcement sent successfully!"
+  sent-title: "&aTitle announcement sent successfully!"
+  sent-custom: "&aCustom announcement sent successfully!"
+  unknown: "&cUnknown subcommand. Use &e/bc help&c."
+  help:
+    - "&8&m-----------------------------------------"
+    - "&b&lVSBROADCAST &8- &e&lCOMMAND HELP"
+    - "&e/bc Actionbar <message> &7- Send an actionbar announcement"
+    - "&e/bc Broadcast <message> &7- Send the default title and subtitle"
+    - "&e/bc Chat <message> &7- Send an announcement in public chat"
+    - "&e/bc Title <message> &7- Send a title-only announcement"
+    - "&e/bc Custom <title> <subtitle> &7- Send a custom title and subtitle"
+    - "&e/bc reload &7- Reload configuration"
+    - "&8&m-----------------------------------------"
